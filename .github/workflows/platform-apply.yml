@@ -119,7 +119,7 @@ jobs:
         with:
           terraform_version: 1.16.5
           terraform_wrapper: false
-      - uses: azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906 # v3.1.0
+      - uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e # v3.1.1
         with:
           client-id: ${{ secrets.PLATFORM_PLAN_CLIENT_ID }}
           tenant-id: ${{ secrets.AZURE_TENANT_ID }}
@@ -182,7 +182,7 @@ jobs:
           else
             echo "ARM_CLIENT_ID=${PLATFORM_CLIENT_ID}" >> "$GITHUB_ENV"
           fi
-      - uses: azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906 # v3.1.0
+      - uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e # v3.1.1
         with:
           client-id: ${{ env.ARM_CLIENT_ID }}
           tenant-id: ${{ secrets.AZURE_TENANT_ID }}
